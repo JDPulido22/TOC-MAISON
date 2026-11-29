@@ -1,0 +1,5 @@
+services:
+  - type: web
+    name: toc-maison
+    runtime: static
+    staticPublishPath: .
