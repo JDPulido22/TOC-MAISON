@@ -593,6 +593,41 @@ h2 {
   margin: 0;
 }
 
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.social-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  background: var(--panel);
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 0.4px;
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+
+.social-pill svg {
+  width: 15px;
+  height: 15px;
+  color: var(--gold);
+  flex-shrink: 0;
+}
+
+.social-pill:hover {
+  border-color: var(--gold);
+  color: var(--cream);
+  background: var(--panel-elevated);
+}
+
 /* Footer */
 .site-footer {
   border-top: 1px solid var(--line);
@@ -625,6 +660,21 @@ h2 {
 
 .footer-tagline {
   letter-spacing: 3px;
+  color: var(--gold);
+}
+
+.footer-social {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.footer-social a {
+  color: var(--muted);
+  transition: color 0.2s ease;
+}
+
+.footer-social a:hover {
   color: var(--gold);
 }
 
