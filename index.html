@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TOC MAISON — relojería de diseño, elegancia y personalidad.">
+  <title>TOC MAISON | Time is a Statement</title>
+  <link rel="icon" type="image/png" href="assets/brand/favicon.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-container">
+      <a class="brand-link" href="#inicio" aria-label="TOC Maison - Inicio">
+        <img src="assets/brand/logo-toc-maison.png" alt="TOC Maison" class="brand-logo">
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuBtn"
+        type="button"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+        aria-controls="navLinks"
+      >
+        ☰
+      </button>
+
+      <nav class="main-nav" id="navLinks" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#identidad">Identidad</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <h1 class="sr-only">TOC Maison</h1>
+          <img
+            src="assets/brand/logo-toc-maison.png"
+            alt="TOC Maison"
+            class="hero-logo"
+          >
+          <p class="tagline">TIME IS A STATEMENT</p>
+          <p class="hero-description">
+            Más que un reloj, una expresión de estilo, elegancia y personalidad.
+          </p>
+          <div class="cta-group" aria-label="Canales de atención por WhatsApp">
+            <a class="cta whatsapp-link" data-wa-index="0" href="#" target="_blank" rel="noopener">
+              <span class="cta-dot" aria-hidden="true">◉</span>
+              WhatsApp · 300 820 3689 ↗
+            </a>
+            <a class="cta cta-outline whatsapp-link" data-wa-index="1" href="#" target="_blank" rel="noopener">
+              <span class="cta-dot" aria-hidden="true">◉</span>
+              WhatsApp · 300 456 9032 ↗
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-showcase" aria-hidden="true">
+          <div class="hero-card">
+            <img
+              src="assets/watches/royal-gold-esmeralda.jpeg"
+              alt="Selección destacada TOC Maison"
+              class="hero-watch"
+            >
+            <div class="hero-seal">
+              <img src="assets/brand/isotipo-gold.png" alt="" class="hero-seal-icon">
+              <span>Edición Seleccionada</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="catalogo">
+      <div class="catalog-head">
+        <div>
+          <div class="eyebrow">Nuestro catálogo</div>
+          <h2>Colección TOC Maison</h2>
+          <p class="section-intro">
+            Diseños atemporales para quienes entienden que cada segundo cuenta.
+          </p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filtrar catálogo">
+          <button class="filter active" type="button" data-filter="todos">
+            Todos <span class="filter-count" data-count="todos"></span>
+          </button>
+          <button class="filter" type="button" data-filter="clasico">
+            Clásicos <span class="filter-count" data-count="clasico"></span>
+          </button>
+          <button class="filter" type="button" data-filter="deportivo">
+            Deportivos <span class="filter-count" data-count="deportivo"></span>
+          </button>
+          <button class="filter" type="button" data-filter="premium">
+            Premium <span class="filter-count" data-count="premium"></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="grid" id="productGrid"></div>
+
+      <div class="catalog-actions" id="catalogActions">
+        <button class="cta cta-outline" id="toggleAllBtn" type="button">
+          Ver toda la colección
+        </button>
+      </div>
+    </section>
+
+    <section class="section about-section" id="nosotros">
+      <div class="about-grid">
+        <div class="about-showcase" aria-label="Sello e isotipo oficial de TOC Maison">
+          <div class="isotipo-frame">
+            <div class="isotipo-ring">
+              <img
+                src="assets/brand/isotipo-gold.png"
+                alt="Isotipo oficial TC de TOC Maison"
+                class="isotipo-emblem"
+              >
+            </div>
+            <span class="isotipo-caption">TOC MAISON · MONOGRAMA OFICIAL</span>
+          </div>
+        </div>
+
+        <div class="about-copy">
+          <div class="eyebrow">Sobre TOC Maison</div>
+          <h2>El tiempo también tiene estilo.</h2>
+          <p class="section-intro">
+            TOC Maison nace de una idea: transformar la manera en que las personas
+            ven y llevan el tiempo. Unimos inspiración clásica y diseño
+            contemporáneo para crear una identidad que transmite carácter,
+            elegancia y personalidad.
+          </p>
+          <a class="cta" href="#identidad">Descubre nuestra esencia ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="identidad">
+      <div class="crest-divider" aria-hidden="true">
+        <span class="crest-line"></span>
+        <img src="assets/brand/isotipo-gold.png" alt="" class="crest-isotipo">
+        <span class="crest-line"></span>
+      </div>
+
+      <div class="identity-head">
+        <div class="eyebrow">Nuestra esencia</div>
+        <h2>Una visión que trasciende el tiempo.</h2>
+      </div>
+
+      <div class="values">
+        <article class="value">
+          <h3>Misión</h3>
+          <p>
+            Ofrecer relojes que combinen diseño, funcionalidad y elegancia,
+            acompañando momentos importantes y reflejando la personalidad de
+            quienes los llevan.
+          </p>
+        </article>
+
+        <article class="value">
+          <h3>Visión</h3>
+          <p>
+            Construir una marca de relojería reconocida por su diseño distintivo,
+            su atención al detalle y una identidad elegante y atemporal.
+          </p>
+        </article>
+
+        <article class="value">
+          <h3>Valores</h3>
+          <p>
+            Elegancia, autenticidad, atención al detalle, confianza y pasión por
+            el diseño.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contacto">
+      <img
+        src="assets/brand/isotipo-gold.png"
+        alt=""
+        class="contact-isotipo"
+        aria-hidden="true"
+      >
+      <div class="eyebrow">Atención personalizada</div>
+      <h2>Tu próximo reloj comienza aquí.</h2>
+      <p>Cuéntanos qué estilo buscas. Elige cualquiera de nuestras dos líneas de WhatsApp.</p>
+      <div class="cta-group cta-group-center" aria-label="Líneas de atención por WhatsApp">
+        <a class="cta whatsapp-link" data-wa-index="0" href="#" target="_blank" rel="noopener">
+          ◉ Asesor 1 · 300 820 3689 ↗
+        </a>
+        <a class="cta cta-outline whatsapp-link" data-wa-index="1" href="#" target="_blank" rel="noopener">
+          ◉ Asesor 2 · 300 456 9032 ↗
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="footer-brand" href="#inicio" aria-label="Volver al inicio">
+        <img src="assets/brand/logo-toc-maison.png" alt="TOC Maison" class="footer-logo">
+      </a>
+      <span class="footer-tagline">TIME IS A STATEMENT</span>
+      <span class="footer-copy">
+        © <span id="year"></span> TOC Maison. Todos los derechos reservados.
+      </span>
+    </div>
+  </footer>
+
+  <!-- Modal de vista rápida para inspeccionar cada reloj -->
+  <div class="modal-backdrop hidden" id="watchModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Cerrar vista rápida">✕</button>
+      <div class="modal-media">
+        <img id="modalImage" src="" alt="">
+      </div>
+      <div class="modal-body">
+        <div class="modal-brand-row">
+          <img src="assets/brand/isotipo-gold.png" alt="" class="modal-isotipo" aria-hidden="true">
+          <span class="eyebrow" id="modalCategory"></span>
+        </div>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDescription"></p>
+        <div class="modal-wa-group">
+          <a class="cta whatsapp-link" id="modalWhatsapp1" href="#" target="_blank" rel="noopener">
+            ◉ Asesor 1 · 300 820 3689 ↗
+          </a>
+          <a class="cta cta-outline whatsapp-link" id="modalWhatsapp2" href="#" target="_blank" rel="noopener">
+            ◉ Asesor 2 · 300 456 9032 ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/catalog.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
